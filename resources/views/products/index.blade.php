@@ -50,7 +50,7 @@
                 <!-- Category -->
                 <div class="col-12 col-md-3 col-lg-3 mb-3 mb-md-0">
                     <span class="d-md-none fw-bold small text-uppercase text-muted me-2">Category:</span>
-                    <span class="badge" style="background-color: {{ $product->category->cat_color ?? '#e2e8f0' }}; color: #1e293b; border: 1px solid rgba(0,0,0,0.1);">
+                    <span class="badge" style="background-color: {{ $product->category->cat_color ?? '#e2e8f0' }}; color: {{ in_array(strtolower($product->category->cat_color ?? ''), ['black', '#000000', '#000']) ? 'white' : '#1e293b' }}; border: 1px solid rgba(0,0,0,0.1);">
                         {{ $product->category->cat_name }}
                     </span>
                 </div>
