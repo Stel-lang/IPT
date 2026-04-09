@@ -201,78 +201,9 @@
 
     @include('partials.header')
 
-    <div class="container-fluid px-0 flex-grow-1">
-        <div class="row g-0 h-100">
-            <!-- Main Content Area -->
-            <div class="col-12 col-xl-9">
-                <div class="container main-content px-4 px-xl-5">
-                    @yield('content')
-                </div>
-            </div>
-
-            <!-- Pre-designed Style Guide Sidebar -->
-            <div class="col-12 col-xl-3 d-none d-xl-block">
-                <div class="style-guide-sidebar h-100">
-                    <h5 class="fw-bold mb-4" style="color: var(--nav-bg);">Style Guide Summary</h5>
-                    
-                    <div class="mb-5">
-                        <h6 class="text-uppercase text-muted small fw-bold mb-3">Color Palette</h6>
-                        
-                        <div class="swatch-item">
-                            <div class="color-swatch" style="background-color: #2a264a;"></div>
-                            <div>
-                                <p class="swatch-label">Dark Indigo</p>
-                                <span class="swatch-hex">#2a264a · Navbar / Footer</span>
-                            </div>
-                        </div>
-
-                        <div class="swatch-item">
-                            <div class="color-swatch" style="background-color: #2a265c;"></div>
-                            <div>
-                                <p class="swatch-label">Deep Purple</p>
-                                <span class="swatch-hex">#2a265c · Primary Button</span>
-                            </div>
-                        </div>
-
-                        <div class="swatch-item">
-                            <div class="color-swatch" style="background-color: #1d1f23;"></div>
-                            <div>
-                                <p class="swatch-label">Indigo Black</p>
-                                <span class="swatch-hex">#1d1f23 · Floating Header</span>
-                            </div>
-                        </div>
-
-                        <div class="swatch-item border" style="border-radius: 8px;">
-                            <div class="color-swatch mb-0" style="background-color: #fcfdff; border-radius: 8px 0 0 8px;"></div>
-                            <div class="ps-3 py-1">
-                                <p class="swatch-label">Near-White</p>
-                                <span class="swatch-hex">#fcfdff · Body Rows</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h6 class="text-uppercase text-muted small fw-bold mb-3">Typography</h6>
-                        <div class="p-3 bg-white rounded-3 shadow-sm border">
-                            <h4 class="fw-bold mb-1" style="font-family: 'Inter', sans-serif;">Inter</h4>
-                            <p class="text-muted small mb-3">Primary Typeface</p>
-                            
-                            <div class="mb-2">
-                                <span class="fw-bold fs-3">Aa</span>
-                                <span class="ms-2">Bold 700</span>
-                            </div>
-                            <div class="mb-2">
-                                <span class="fw-semibold fs-4">Aa</span>
-                                <span class="ms-2">SemiBold 600</span>
-                            </div>
-                            <div>
-                                <span class="fw-normal fs-5">Aa</span>
-                                <span class="ms-2">Regular 400</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <div class="container-fluid flex-grow-1">
+        <div class="container main-content px-4 px-xl-5">
+            @yield('content')
         </div>
     </div>
 
